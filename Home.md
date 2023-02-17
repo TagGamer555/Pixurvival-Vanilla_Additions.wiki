@@ -4,7 +4,7 @@ Welcome to the Pixurvival Vanilla Additions wiki!
 This page will help to know how to run the pack!
 
 
-First, you have to install and unzip Pixurvival.
+First, you have to install and unzip Pixurvival. <https://pixurvival.itch.io/pixurvival>
 
 Second, you have to download this content pack and put it into folder called 'contentPacks'.
 
