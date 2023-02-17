@@ -5,8 +5,11 @@ This page will help to know how to run the pack!
 
 
 First, you have to install and unzip Pixurvival.
+
 Second, you have to download this content pack and put it into folder called 'contentPacks'.
+
 Third, launch your 'pixurvival.jar', and click on "New solo game'
+
 Finally, select in the content pack list 'Vanilla Additions x.x' and select any mode. Once done, name you save file (optional) and launch game.
 
 
